@@ -1,0 +1,1 @@
+Two caddy containers. Built from a caddy image. Both serving a simple index.html and each one port mapped into a different ip. They'll both run in a default network when spinned with docker compose up.
